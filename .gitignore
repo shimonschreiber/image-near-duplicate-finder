@@ -7,3 +7,4 @@ venv/
 .history/
 .DS_Store
 Thumbs.db
+*.exe
